@@ -79,11 +79,19 @@ python app.py
 
 User output example screenshot:
 
-![Screenshot1](Images/1_ShopAssistChat.png)
+![Screenshot1](Images/Chatbot_1.png)
 
 
-![Screenshot2](Images/2_ShopAssistChat.png)
+![Screenshot2](Images/Chatbot_2.png)
 
 
-![Screenshot3](Images/3_ShopAssistChat.png)
+![Screenshot3](Images/Chatbot_3.png)
+
+![Screenshot3](Images/Chatbot_4.png)
+
+![Screenshot3](Images/Chatbot_5.png)
+
+![Screenshot3](Images/Chatbot_6.png)
+
+![Screenshot3](Images/Chatbot_7.png)
 
